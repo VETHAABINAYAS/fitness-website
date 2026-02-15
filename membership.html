@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Membership</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>FitLife Gym</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="membership.html">Membership</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <h2>Membership Signup</h2>
+
+    <form>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <button>Register</button>
+    </form>
+
+    <h2>BMI Calculator</h2>
+
+    <form onsubmit="return false;">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <p id="result"></p>
+    </form>
+</section>
+
+<script src="script.js"></script>
+<footer>© 2026 FitLife Gym</footer>
+</body>
+</html>
